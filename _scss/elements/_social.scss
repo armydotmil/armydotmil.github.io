@@ -21,16 +21,6 @@
   }
 }
 
-#social-id .social-button {
-  padding: 15px 10px;
-
-  @include breakpoints.breakpoints(nav tablet lg_tablet sm_desktop desktop large really_big) {
-    padding: 15px 16px;
-  }
-
-  a { padding: 0; }
-}
-
 // when the social bar has focus override any hidden state
 .social-bar.scrolled-down:not(.focus-in) {
   bottom: -50px;

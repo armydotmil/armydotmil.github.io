@@ -6,7 +6,7 @@
 @use "sass:map";
 $submenu-height: 56px;
 
-nav {
+nav.page-nav {
   background: map.get(colors.$army-branding, grey10);
   position: relative;
   z-index: 1;
@@ -74,7 +74,7 @@ nav {
 }
 
 // extra markup overrides some of the nav behavior for dropdown
-nav {
+nav.page-nav {
   
   .subnav-container {
     max-height: $submenu-height;
